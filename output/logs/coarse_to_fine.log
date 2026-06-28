@@ -1,0 +1,90 @@
+Input metadata: {'path': '/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy', 'shape': (608, 2560, 2176), 'dtype': 'float32', 'file_size_gb': 12.61718761920929, 'ram_gb': 0.06692123413085938}
+Building low-resolution 3D volume...
+Original shape: (608, 2560, 2176)
+Low-res shape: (304, 320, 272)
+z_factor=2, xy_factor=8
+Built low-res slice 0/304 | RAM: 0.09 GB
+Built low-res slice 20/304 | RAM: 0.51 GB
+Built low-res slice 40/304 | RAM: 0.94 GB
+Built low-res slice 60/304 | RAM: 1.36 GB
+Built low-res slice 80/304 | RAM: 1.78 GB
+Built low-res slice 100/304 | RAM: 2.20 GB
+Built low-res slice 120/304 | RAM: 2.63 GB
+Built low-res slice 140/304 | RAM: 3.05 GB
+Built low-res slice 160/304 | RAM: 3.47 GB
+Built low-res slice 180/304 | RAM: 3.89 GB
+Built low-res slice 200/304 | RAM: 4.32 GB
+Built low-res slice 220/304 | RAM: 4.74 GB
+Built low-res slice 240/304 | RAM: 5.16 GB
+Built low-res slice 260/304 | RAM: 5.58 GB
+Built low-res slice 280/304 | RAM: 6.01 GB
+Built low-res slice 300/304 | RAM: 6.43 GB
+Segmenting low-resolution 3D volume...
+Initial low-res foreground ratio: 0.3607
+Low-res segmentation info: {'p_low': 0.0, 'p_high': 0.9491831064224243, 'threshold_norm': 0.2568359375, 'coarse_ratio': 0.36573456093991874, 'inner_ratio': 0.3534246958446207, 'outer_ratio': 0.39054707152186535}
+Full-resolution refinement
+threshold_original=0.2438, boundary_threshold=0.1828
+Processed slice 0/608 | RAM=0.24 GB | Peak=0.24 GB
+Processed slice 10/608 | RAM=0.36 GB | Peak=0.36 GB
+Processed slice 20/608 | RAM=0.50 GB | Peak=0.50 GB
+Processed slice 30/608 | RAM=0.66 GB | Peak=0.66 GB
+Processed slice 40/608 | RAM=0.84 GB | Peak=0.84 GB
+Processed slice 50/608 | RAM=1.02 GB | Peak=1.02 GB
+Processed slice 60/608 | RAM=1.20 GB | Peak=1.20 GB
+Processed slice 70/608 | RAM=1.39 GB | Peak=1.39 GB
+Processed slice 80/608 | RAM=1.60 GB | Peak=1.60 GB
+Processed slice 90/608 | RAM=1.84 GB | Peak=1.84 GB
+Processed slice 100/608 | RAM=2.08 GB | Peak=2.08 GB
+Processed slice 110/608 | RAM=2.32 GB | Peak=2.32 GB
+Processed slice 120/608 | RAM=2.56 GB | Peak=2.56 GB
+Processed slice 130/608 | RAM=2.80 GB | Peak=2.80 GB
+Processed slice 140/608 | RAM=3.03 GB | Peak=3.03 GB
+Processed slice 150/608 | RAM=3.25 GB | Peak=3.25 GB
+Processed slice 160/608 | RAM=3.48 GB | Peak=3.48 GB
+Processed slice 170/608 | RAM=3.72 GB | Peak=3.72 GB
+Processed slice 180/608 | RAM=3.96 GB | Peak=3.96 GB
+Processed slice 190/608 | RAM=4.20 GB | Peak=4.20 GB
+Processed slice 200/608 | RAM=4.44 GB | Peak=4.44 GB
+Processed slice 210/608 | RAM=4.69 GB | Peak=4.69 GB
+Processed slice 220/608 | RAM=4.94 GB | Peak=4.94 GB
+Processed slice 230/608 | RAM=5.19 GB | Peak=5.19 GB
+Processed slice 240/608 | RAM=5.45 GB | Peak=5.45 GB
+Processed slice 250/608 | RAM=5.70 GB | Peak=5.70 GB
+Processed slice 260/608 | RAM=5.96 GB | Peak=5.96 GB
+Processed slice 270/608 | RAM=6.22 GB | Peak=6.22 GB
+Processed slice 280/608 | RAM=6.47 GB | Peak=6.47 GB
+Processed slice 290/608 | RAM=6.73 GB | Peak=6.73 GB
+Processed slice 300/608 | RAM=6.98 GB | Peak=6.98 GB
+Processed slice 310/608 | RAM=7.23 GB | Peak=7.23 GB
+Processed slice 320/608 | RAM=7.48 GB | Peak=7.48 GB
+Processed slice 330/608 | RAM=7.72 GB | Peak=7.72 GB
+Processed slice 340/608 | RAM=7.97 GB | Peak=7.97 GB
+Processed slice 350/608 | RAM=8.21 GB | Peak=8.21 GB
+Processed slice 360/608 | RAM=8.45 GB | Peak=8.45 GB
+Processed slice 370/608 | RAM=8.69 GB | Peak=8.69 GB
+Processed slice 380/608 | RAM=8.93 GB | Peak=8.93 GB
+Processed slice 390/608 | RAM=9.17 GB | Peak=9.17 GB
+Processed slice 400/608 | RAM=9.41 GB | Peak=9.41 GB
+Processed slice 410/608 | RAM=9.64 GB | Peak=9.64 GB
+Processed slice 420/608 | RAM=9.88 GB | Peak=9.88 GB
+Processed slice 430/608 | RAM=10.11 GB | Peak=10.11 GB
+Processed slice 440/608 | RAM=10.33 GB | Peak=10.33 GB
+Processed slice 450/608 | RAM=10.54 GB | Peak=10.54 GB
+Processed slice 460/608 | RAM=10.75 GB | Peak=10.75 GB
+Processed slice 470/608 | RAM=10.95 GB | Peak=10.95 GB
+Processed slice 480/608 | RAM=11.15 GB | Peak=11.15 GB
+Processed slice 490/608 | RAM=11.34 GB | Peak=11.34 GB
+Processed slice 500/608 | RAM=11.53 GB | Peak=11.53 GB
+Processed slice 510/608 | RAM=11.72 GB | Peak=11.72 GB
+Processed slice 520/608 | RAM=11.90 GB | Peak=11.90 GB
+Processed slice 530/608 | RAM=12.07 GB | Peak=12.07 GB
+Processed slice 540/608 | RAM=12.24 GB | Peak=12.24 GB
+Processed slice 550/608 | RAM=12.41 GB | Peak=12.41 GB
+Processed slice 560/608 | RAM=12.57 GB | Peak=12.57 GB
+Processed slice 570/608 | RAM=12.72 GB | Peak=12.72 GB
+Processed slice 580/608 | RAM=12.83 GB | Peak=12.83 GB
+Processed slice 590/608 | RAM=12.93 GB | Peak=12.93 GB
+Processed slice 600/608 | RAM=13.02 GB | Peak=13.02 GB
+Saved report: /workspace/output/coarse_to_fine_report.json
+Done.
+{'method': 'coarse_to_fine', 'input_path': '/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy', 'output_path': '/workspace/output/mouse_brain_mask_coarse_to_fine.npy', 'cache_path': '/workspace/output/coarse_to_fine_cache.npz', 'lowres_info': {'z_factor': 2, 'xy_factor': 8, 'lowres_shape': (304, 320, 272), 'lowres_runtime_minutes': 0.08255690733591715}, 'coarse_info': {'p_low': 0.0, 'p_high': 0.9491831064224243, 'threshold_norm': 0.2568359375, 'coarse_ratio': 0.36573456093991874, 'inner_ratio': 0.3534246958446207, 'outer_ratio': 0.39054707152186535}, 'fullres_info': {'stage': 'fullres_refinement', 'shape': [608, 2560, 2176], 'runtime_minutes': 4.161563726266225, 'peak_ram_gb': 13.022239685058594, 'threshold_original': 0.24378433299716562, 'boundary_threshold': 0.18283824974787422, 'boundary_factor': 0.75}, 'total_runtime_minutes': 4.4100964069366455, 'mask_summary': {'shape': [608, 2560, 2176], 'dtype': 'uint8', 'total_foreground_voxels': 1281452478, 'mean_foreground_per_slice': 2107652.101973684, 'min_foreground_per_slice': 0, 'max_foreground_per_slice': 3199890, 'mean_foreground_fraction_per_slice': 0.3783555157782492, 'selected_slice_counts': {0: 216227, 152: 2377339, 304: 3030341, 456: 2260236, 607: 0}}, 'execution_profile': {'profile': 'ram64', 'batch_slices': 32, 'workers': 8, 'notes': 'The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals.'}}

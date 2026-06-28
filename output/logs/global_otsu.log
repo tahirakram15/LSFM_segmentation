@@ -1,0 +1,70 @@
+Input metadata: {'path': '/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy', 'shape': (608, 2560, 2176), 'dtype': 'float32', 'file_size_gb': 12.61718761920929, 'ram_gb': 0.06611251831054688}
+Sampling volume for global Otsu threshold estimation...
+Sampled z=0/608, RAM=0.07 GB
+Sampled z=160/608, RAM=0.13 GB
+Sampled z=320/608, RAM=0.19 GB
+Sampled z=480/608, RAM=0.26 GB
+Processed slice 0/608 | RAM=0.10 GB | Peak=0.10 GB
+Processed slice 10/608 | RAM=0.35 GB | Peak=0.35 GB
+Processed slice 20/608 | RAM=0.61 GB | Peak=0.61 GB
+Processed slice 30/608 | RAM=0.87 GB | Peak=0.87 GB
+Processed slice 40/608 | RAM=1.13 GB | Peak=1.13 GB
+Processed slice 50/608 | RAM=1.39 GB | Peak=1.39 GB
+Processed slice 60/608 | RAM=1.65 GB | Peak=1.65 GB
+Processed slice 70/608 | RAM=1.91 GB | Peak=1.91 GB
+Processed slice 80/608 | RAM=2.17 GB | Peak=2.17 GB
+Processed slice 90/608 | RAM=2.43 GB | Peak=2.43 GB
+Processed slice 100/608 | RAM=2.69 GB | Peak=2.69 GB
+Processed slice 110/608 | RAM=2.95 GB | Peak=2.95 GB
+Processed slice 120/608 | RAM=3.21 GB | Peak=3.21 GB
+Processed slice 130/608 | RAM=3.47 GB | Peak=3.47 GB
+Processed slice 140/608 | RAM=3.73 GB | Peak=3.73 GB
+Processed slice 150/608 | RAM=3.99 GB | Peak=3.99 GB
+Processed slice 160/608 | RAM=4.25 GB | Peak=4.25 GB
+Processed slice 170/608 | RAM=4.50 GB | Peak=4.50 GB
+Processed slice 180/608 | RAM=4.76 GB | Peak=4.76 GB
+Processed slice 190/608 | RAM=5.02 GB | Peak=5.02 GB
+Processed slice 200/608 | RAM=5.28 GB | Peak=5.28 GB
+Processed slice 210/608 | RAM=5.54 GB | Peak=5.54 GB
+Processed slice 220/608 | RAM=5.80 GB | Peak=5.80 GB
+Processed slice 230/608 | RAM=6.06 GB | Peak=6.06 GB
+Processed slice 240/608 | RAM=6.32 GB | Peak=6.32 GB
+Processed slice 250/608 | RAM=6.58 GB | Peak=6.58 GB
+Processed slice 260/608 | RAM=6.84 GB | Peak=6.84 GB
+Processed slice 270/608 | RAM=7.10 GB | Peak=7.10 GB
+Processed slice 280/608 | RAM=7.36 GB | Peak=7.36 GB
+Processed slice 290/608 | RAM=7.62 GB | Peak=7.62 GB
+Processed slice 300/608 | RAM=7.88 GB | Peak=7.88 GB
+Processed slice 310/608 | RAM=8.14 GB | Peak=8.14 GB
+Processed slice 320/608 | RAM=8.40 GB | Peak=8.40 GB
+Processed slice 330/608 | RAM=8.66 GB | Peak=8.66 GB
+Processed slice 340/608 | RAM=8.91 GB | Peak=8.91 GB
+Processed slice 350/608 | RAM=9.17 GB | Peak=9.17 GB
+Processed slice 360/608 | RAM=9.43 GB | Peak=9.43 GB
+Processed slice 370/608 | RAM=9.69 GB | Peak=9.69 GB
+Processed slice 380/608 | RAM=9.95 GB | Peak=9.95 GB
+Processed slice 390/608 | RAM=10.21 GB | Peak=10.21 GB
+Processed slice 400/608 | RAM=10.47 GB | Peak=10.47 GB
+Processed slice 410/608 | RAM=10.73 GB | Peak=10.73 GB
+Processed slice 420/608 | RAM=10.99 GB | Peak=10.99 GB
+Processed slice 430/608 | RAM=11.25 GB | Peak=11.25 GB
+Processed slice 440/608 | RAM=11.51 GB | Peak=11.51 GB
+Processed slice 450/608 | RAM=11.77 GB | Peak=11.77 GB
+Processed slice 460/608 | RAM=12.03 GB | Peak=12.03 GB
+Processed slice 470/608 | RAM=12.29 GB | Peak=12.29 GB
+Processed slice 480/608 | RAM=12.55 GB | Peak=12.55 GB
+Processed slice 490/608 | RAM=12.81 GB | Peak=12.81 GB
+Processed slice 500/608 | RAM=13.07 GB | Peak=13.07 GB
+Processed slice 510/608 | RAM=13.32 GB | Peak=13.32 GB
+Processed slice 520/608 | RAM=13.58 GB | Peak=13.58 GB
+Processed slice 530/608 | RAM=13.84 GB | Peak=13.84 GB
+Processed slice 540/608 | RAM=14.10 GB | Peak=14.10 GB
+Processed slice 550/608 | RAM=14.36 GB | Peak=14.36 GB
+Processed slice 560/608 | RAM=14.62 GB | Peak=14.62 GB
+Processed slice 570/608 | RAM=14.88 GB | Peak=14.88 GB
+Processed slice 580/608 | RAM=15.14 GB | Peak=15.14 GB
+Processed slice 590/608 | RAM=15.40 GB | Peak=15.40 GB
+Processed slice 600/608 | RAM=15.66 GB | Peak=15.66 GB
+Saved report: /workspace/output/global_otsu_report.json
+Done.
+{'method': 'global_otsu', 'input_path': '/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy', 'output_path': '/workspace/output/mouse_brain_mask_global_otsu.npy', 'shape': [608, 2560, 2176], 'threshold_info': {'threshold': 0.24766561392971198, 'sample_voxels': 206720, 'z_step': 16, 'y_step': 32, 'x_step': 32}, 'runtime_minutes': 0.13983561595280966, 'peak_ram_gb': 15.659217834472656, 'mask_summary': {'shape': [608, 2560, 2176], 'dtype': 'uint8', 'total_foreground_voxels': 1192150262, 'mean_foreground_per_slice': 1960773.457236842, 'min_foreground_per_slice': 0, 'max_foreground_per_slice': 2908487, 'mean_foreground_fraction_per_slice': 0.35198857156853924, 'selected_slice_counts': {0: 211093, 152: 2286059, 304: 2840258, 456: 2112627, 607: 0}}, 'execution_profile': {'profile': 'ram64', 'batch_slices': 64, 'workers': 8, 'notes': 'The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals.'}}

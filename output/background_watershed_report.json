@@ -1,0 +1,71 @@
+{
+  "method": "background_watershed",
+  "input_path": "/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy",
+  "output_path": "/workspace/output/mouse_brain_mask_background_watershed.npy",
+  "lowres_info": {
+    "z_factor": 2,
+    "xy_factor": 8,
+    "lowres_shape": [
+      304,
+      320,
+      272
+    ],
+    "lowres_runtime_minutes": 0.08222403526306152
+  },
+  "correction_info": {
+    "corr_p_low": -0.18336195304989814,
+    "corr_p_high": 0.5865280428528772,
+    "sigma_z": 1.0,
+    "sigma_y": 18.0,
+    "sigma_x": 18.0
+  },
+  "watershed_info": {
+    "otsu_threshold": 0.3724794621392711,
+    "fg_seed_threshold": 0.3724794621392711,
+    "bg_seed_threshold": 0.21764282882213593,
+    "fg_percentile": 88.0,
+    "bg_percentile": 35.0,
+    "coarse_ratio": 0.08262875205592106,
+    "inner_ratio": 0.057856906383030184,
+    "outer_ratio": 0.13491985687161379
+  },
+  "fullres_info": {
+    "stage": "watershed_fullres_refinement",
+    "shape": [
+      608,
+      2560,
+      2176
+    ],
+    "runtime_minutes": 5.317918546994528,
+    "peak_ram_gb": 15.84747314453125,
+    "boundary_factor": 0.75,
+    "boundary_threshold_norm": 0.2793595966044533
+  },
+  "total_runtime_minutes": 6.244362012545268,
+  "mask_summary": {
+    "shape": [
+      608,
+      2560,
+      2176
+    ],
+    "dtype": "uint8",
+    "total_foreground_voxels": 413168753,
+    "mean_foreground_per_slice": 679553.8700657894,
+    "min_foreground_per_slice": 0,
+    "max_foreground_per_slice": 1665143,
+    "mean_foreground_fraction_per_slice": 0.12199022541105194,
+    "selected_slice_counts": {
+      "0": 203250,
+      "152": 544500,
+      "304": 667082,
+      "456": 1204661,
+      "607": 0
+    }
+  },
+  "execution_profile": {
+    "profile": "ram64",
+    "batch_slices": 16,
+    "workers": 8,
+    "notes": "The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals."
+  }
+}

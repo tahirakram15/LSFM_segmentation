@@ -1,0 +1,45 @@
+{
+  "method": "global_otsu",
+  "input_path": "/workspace/Data/250616_WT564_NS5-594_Gal3-647_11-49-06.npy",
+  "output_path": "/workspace/output/mouse_brain_mask_global_otsu.npy",
+  "shape": [
+    608,
+    2560,
+    2176
+  ],
+  "threshold_info": {
+    "threshold": 0.24766561392971198,
+    "sample_voxels": 206720,
+    "z_step": 16,
+    "y_step": 32,
+    "x_step": 32
+  },
+  "runtime_minutes": 0.13983561595280966,
+  "peak_ram_gb": 15.659217834472656,
+  "mask_summary": {
+    "shape": [
+      608,
+      2560,
+      2176
+    ],
+    "dtype": "uint8",
+    "total_foreground_voxels": 1192150262,
+    "mean_foreground_per_slice": 1960773.457236842,
+    "min_foreground_per_slice": 0,
+    "max_foreground_per_slice": 2908487,
+    "mean_foreground_fraction_per_slice": 0.35198857156853924,
+    "selected_slice_counts": {
+      "0": 211093,
+      "152": 2286059,
+      "304": 2840258,
+      "456": 2112627,
+      "607": 0
+    }
+  },
+  "execution_profile": {
+    "profile": "ram64",
+    "batch_slices": 64,
+    "workers": 8,
+    "notes": "The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals."
+  }
+}
