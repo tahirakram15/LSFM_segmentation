@@ -4,11 +4,11 @@ import argparse
 import shutil
 from pathlib import Path
 
-from .coarse_to_fine import segment_coarse_to_fine
-from .global_otsu import segment_global_otsu
+from .coarse_to_fine import segment_coarse_to_fine, segment_coarse_to_fine_ram64
+from .global_otsu import segment_global_otsu, segment_global_otsu_ram64
 from .metrics import mask_summary
 from .utils import npy_metadata, write_json
-from .watershed import segment_background_watershed
+from .watershed import segment_background_watershed, segment_background_watershed_ram64
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -18,9 +18,9 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--input", required=True, help="Input 3D NumPy volume path, shape (Z,H,W).")
     parser.add_argument("--output", required=True, help="Output binary mask path, .npy uint8 values {0,1}.")
     parser.add_argument("--method", choices=["coarse", "global", "watershed"], default="coarse", help="Segmentation method. Default: coarse, based on the coarse-to-fine 3D morphological refinement method.")
-    parser.add_argument("--profile", choices=["safe", "ram64"], default="safe", help="Execution profile. 'safe' preserves the memory-conservative implementation; 'ram64' records high-RAM VAST.ai settings for reproducible runs.")
-    parser.add_argument("--batch-slices", type=int, default=1, help="Planned Z-batch size for RAM64 execution. Current implementations remain memory-safe and process internally as needed.")
-    parser.add_argument("--workers", type=int, default=1, help="Planned worker count for RAM64 post-processing. Current implementations remain single-process unless a method uses this value.")
+    parser.add_argument("--profile", choices=["safe", "ram64"], default="safe", help="Execution profile. 'safe' preserves the memory-conservative implementation; 'ram64' uses high-RAM batched implementations.")
+    parser.add_argument("--batch-slices", type=int, default=1, help="Z-batch size for RAM64 execution.")
+    parser.add_argument("--workers", type=int, default=1, help="Worker count for RAM64 per-slice cleanup.")
     parser.add_argument("--cache", default=None, help="Optional .npz cache for coarse masks.")
     parser.add_argument("--reuse-cache", action="store_true", help="Reuse existing coarse cache when possible.")
     parser.add_argument("--z-factor", type=int, default=2, help="Low-res Z downsampling factor.")
@@ -41,13 +41,35 @@ def main() -> None:
     args = build_parser().parse_args()
     print("Input metadata:", npy_metadata(args.input))
 
-    if args.method == "global":
+    if args.method == "global" and args.profile == "ram64":
+        report = segment_global_otsu_ram64(
+            input_path=args.input,
+            output_path=args.output,
+            batch_slices=args.batch_slices,
+            flush_every=args.flush_every,
+            start_z=args.start_z,
+        )
+    elif args.method == "global":
         report = segment_global_otsu(
             input_path=args.input,
             output_path=args.output,
             tile_rows=args.tile_rows,
             flush_every=args.flush_every,
             start_z=args.start_z,
+        )
+    elif args.method == "watershed" and args.profile == "ram64":
+        report = segment_background_watershed_ram64(
+            input_path=args.input,
+            output_path=args.output,
+            z_factor=args.z_factor,
+            xy_factor=args.xy_factor,
+            boundary_factor=args.boundary_factor,
+            fg_percentile=args.fg_percentile,
+            bg_percentile=args.bg_percentile,
+            batch_slices=args.batch_slices,
+            workers=args.workers,
+            start_z=args.start_z,
+            fill_holes=not args.no_fill_holes,
         )
     elif args.method == "watershed":
         report = segment_background_watershed(
@@ -60,6 +82,20 @@ def main() -> None:
             bg_percentile=args.bg_percentile,
             flush_every=args.flush_every,
             start_z=args.start_z,
+            fill_holes=not args.no_fill_holes,
+        )
+    elif args.profile == "ram64":
+        report = segment_coarse_to_fine_ram64(
+            input_path=args.input,
+            output_path=args.output,
+            cache_path=args.cache,
+            z_factor=args.z_factor,
+            xy_factor=args.xy_factor,
+            boundary_factor=args.boundary_factor,
+            batch_slices=args.batch_slices,
+            workers=args.workers,
+            start_z=args.start_z,
+            reuse_cache=args.reuse_cache,
             fill_holes=not args.no_fill_holes,
         )
     else:
@@ -82,7 +118,7 @@ def main() -> None:
         "profile": args.profile,
         "batch_slices": int(args.batch_slices),
         "workers": int(args.workers),
-        "notes": "The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals.",
+        "notes": "safe uses memory-conservative methods; ram64 uses batched high-RAM methods when available.",
     }
 
     if args.copy_to:

@@ -1,10 +1,10 @@
 {
   "method": "global",
   "profile": "ram64",
-  "batch_slices": 64,
+  "batch_slices": 128,
   "workers": 8,
   "tile_rows": 512,
   "flush_every": 10,
   "start_z": 0,
-  "notes": "VAST.ai 64 GB RAM profile for the global Otsu baseline. The CLI accepts batch_slices/workers for reproducibility; current global implementation remains memory-safe."
+  "notes": "VAST.ai 64 GB RAM profile for the global Otsu baseline. Preloads the full input volume, estimates a denser threshold, allocates the full output mask in RAM, and thresholds in large Z-batches."
 }

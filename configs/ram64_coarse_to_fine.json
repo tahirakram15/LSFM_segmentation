@@ -1,7 +1,7 @@
 {
   "method": "coarse",
   "profile": "ram64",
-  "batch_slices": 32,
+  "batch_slices": 64,
   "workers": 8,
   "z_factor": 2,
   "xy_factor": 8,
@@ -9,5 +9,5 @@
   "flush_every": 10,
   "start_z": 0,
   "fill_holes": true,
-  "notes": "VAST.ai 64 GB RAM profile for the recommended coarse-to-fine pipeline. Batch and worker values document the intended high-RAM run contract."
+  "notes": "VAST.ai 64 GB RAM profile for the recommended coarse-to-fine pipeline. Preloads the full input volume, builds full-resolution inner/outer priors in RAM, allocates the full output mask in RAM, and refines in Z-batches."
 }

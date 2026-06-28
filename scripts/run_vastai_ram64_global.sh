@@ -12,7 +12,7 @@ python -u -m lsfm_brain_seg \
   --output "${OUTDIR}/mouse_brain_mask_global_otsu.npy" \
   --method global \
   --profile ram64 \
-  --batch-slices "${BATCH_SLICES:-64}" \
+  --batch-slices "${BATCH_SLICES:-128}" \
   --workers "${WORKERS:-8}" \
   --tile-rows "${TILE_ROWS:-512}" \
   --flush-every "${FLUSH_EVERY:-10}" \

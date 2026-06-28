@@ -13,7 +13,7 @@ python -u -m lsfm_brain_seg \
   --cache "${OUTDIR}/coarse_to_fine_cache.npz" \
   --method coarse \
   --profile ram64 \
-  --batch-slices "${BATCH_SLICES:-32}" \
+  --batch-slices "${BATCH_SLICES:-64}" \
   --workers "${WORKERS:-8}" \
   --z-factor "${Z_FACTOR:-2}" \
   --xy-factor "${XY_FACTOR:-8}" \

@@ -12,7 +12,7 @@ python -u -m lsfm_brain_seg \
   --output "${OUTDIR}/mouse_brain_mask_background_watershed.npy" \
   --method watershed \
   --profile ram64 \
-  --batch-slices "${BATCH_SLICES:-16}" \
+  --batch-slices "${BATCH_SLICES:-32}" \
   --workers "${WORKERS:-8}" \
   --z-factor "${Z_FACTOR:-2}" \
   --xy-factor "${XY_FACTOR:-8}" \

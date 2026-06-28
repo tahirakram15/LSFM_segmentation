@@ -4,9 +4,9 @@ A GitHub-ready CPU-only project for full-resolution 3D segmentation of a large m
 
 The project converts three exploratory notebooks into a reusable Python package with command-line execution, memory-mapped I/O, chunked processing, reports, visualization utilities, and synthetic tests.
 
-## VAST.ai 64 GB RAM scaffold
+## VAST.ai 64 GB RAM implementation
 
-The `vastai-ram64-optimized` branch includes Linux runner scripts, RAM64 configs, and packaging utilities for running the same three methods on a VAST.ai machine. See [docs/VASTAI_RAM64_RUN.md](docs/VASTAI_RAM64_RUN.md).
+The `vastai-ram64-optimized` branch includes high-RAM implementations, Linux runner scripts, RAM64 configs, and packaging utilities for running the same three methods on a VAST.ai machine. See [docs/VASTAI_RAM64_RUN.md](docs/VASTAI_RAM64_RUN.md).
 
 ## Recommended method
 
