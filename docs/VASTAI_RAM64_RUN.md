@@ -138,24 +138,27 @@ Expected GitHub-friendly packaged artifacts:
 /workspace/output/qualitative_all_methods/
 ```
 
-## Push Results Back To GitHub
+## Save Or Publish Results
 
-After packaging, copy the lightweight files into the repo's `output/` folder if you used `/workspace/output` outside the repo:
+This scaffold branch intentionally ignores `output/` and `RESULTS.md` so committed local/main-branch results do not mix with high-RAM VAST.ai runs.
+
+After packaging, copy lightweight files into the repo's `output/` folder only if you want to create a separate result commit or result branch:
 
 ```bash
 rsync -av --exclude='*.npy' --exclude='*.npz' /workspace/output/ output/
 ```
 
-Then commit and push:
+Recommended: create a dedicated result branch before committing VAST.ai outputs:
 
 ```bash
+git switch -c vastai-ram64-results
 git status --short --ignored
-git add output RESULTS.md
+git add -f output
 git commit -m "Add VAST.ai RAM64 results"
-git push origin vastai-ram64-optimized
+git push origin vastai-ram64-results
 ```
 
-The `.gitignore` file excludes the multi-GB `.npy` masks and `.npz` caches.
+Use `git add -f output` because `output/` is ignored on the scaffold branch. The `.gitignore` file still excludes the multi-GB `.npy` masks and `.npz` caches.
 
 ## Notes On The RAM64 Scaffold
 

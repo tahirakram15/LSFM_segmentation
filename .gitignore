@@ -11,5 +11,7 @@ venv/
 *.nii
 *.nii.gz
 outputs/
+output/
+RESULTS.md
 runs/
 .cache/
