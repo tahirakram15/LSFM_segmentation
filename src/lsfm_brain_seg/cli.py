@@ -18,6 +18,9 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--input", required=True, help="Input 3D NumPy volume path, shape (Z,H,W).")
     parser.add_argument("--output", required=True, help="Output binary mask path, .npy uint8 values {0,1}.")
     parser.add_argument("--method", choices=["coarse", "global", "watershed"], default="coarse", help="Segmentation method. Default: coarse, based on the coarse-to-fine 3D morphological refinement method.")
+    parser.add_argument("--profile", choices=["safe", "ram64"], default="safe", help="Execution profile. 'safe' preserves the memory-conservative implementation; 'ram64' records high-RAM VAST.ai settings for reproducible runs.")
+    parser.add_argument("--batch-slices", type=int, default=1, help="Planned Z-batch size for RAM64 execution. Current implementations remain memory-safe and process internally as needed.")
+    parser.add_argument("--workers", type=int, default=1, help="Planned worker count for RAM64 post-processing. Current implementations remain single-process unless a method uses this value.")
     parser.add_argument("--cache", default=None, help="Optional .npz cache for coarse masks.")
     parser.add_argument("--reuse-cache", action="store_true", help="Reuse existing coarse cache when possible.")
     parser.add_argument("--z-factor", type=int, default=2, help="Low-res Z downsampling factor.")
@@ -74,6 +77,13 @@ def main() -> None:
         )
 
     report["mask_summary"] = mask_summary(args.output)
+
+    report["execution_profile"] = {
+        "profile": args.profile,
+        "batch_slices": int(args.batch_slices),
+        "workers": int(args.workers),
+        "notes": "The ram64 profile is a VAST.ai-oriented command contract. Existing method implementations remain memory-safe unless explicitly optimized in method internals.",
+    }
 
     if args.copy_to:
         Path(args.copy_to).parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,15 @@
+{
+  "method": "watershed",
+  "profile": "ram64",
+  "batch_slices": 16,
+  "workers": 8,
+  "z_factor": 2,
+  "xy_factor": 8,
+  "boundary_factor": 0.75,
+  "fg_percentile": 88,
+  "bg_percentile": 35,
+  "flush_every": 10,
+  "start_z": 0,
+  "fill_holes": true,
+  "notes": "VAST.ai 64 GB RAM profile for background-corrected marker watershed. Uses a smaller batch target because this method has heavier background-correction temporaries."
+}
