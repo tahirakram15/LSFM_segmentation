@@ -1,0 +1,4 @@
+method_option,report_method,runtime_minutes,peak_ram_gb,total_foreground_voxels,mean_foreground_fraction_per_slice,report_path,mask_path
+global_otsu_thresholding_baseline,global_otsu,0.857,10.436,1192150262,0.351989,output/global_otsu_report.json,output/mouse_brain_mask_global_otsu.npy
+coarse_to_fine_3d_morphological_refinement,coarse_to_fine,6.035,10.231,1281452478,0.378356,output/coarse_to_fine_report.json,output/mouse_brain_mask_coarse_to_fine.npy
+background_corrected_marker_watershed,background_watershed,8.033,10.611,413168753,0.121990,output/background_watershed_report.json,output/mouse_brain_mask_background_watershed.npy

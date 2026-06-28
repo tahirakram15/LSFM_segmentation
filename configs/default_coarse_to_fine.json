@@ -1,0 +1,10 @@
+{
+  "method": "coarse",
+  "z_factor": 2,
+  "xy_factor": 8,
+  "boundary_factor": 0.75,
+  "flush_every": 5,
+  "start_z": 0,
+  "fill_holes": true,
+  "notes": "Default configuration based on the coarse-to-fine 3D morphological refinement method: low-resolution 3D mask + full-resolution boundary refinement."
+}

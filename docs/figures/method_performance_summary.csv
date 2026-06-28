@@ -1,0 +1,4 @@
+notebook,method,low_res_build_min,full_res_runtime_min,estimated_total_runtime_min,peak_ram_gb,mean_foreground_voxels_per_slice,mean_foreground_percent_per_slice,max_foreground_voxels_per_slice,max_foreground_percent_per_slice
+global_otsu_thresholding_baseline,Global sampled Otsu + full-res tiled threshold,0.0,2.6,2.6,5.94,1960773.457236842,35.198857156853926,2908487,52.211752498851105
+coarse_to_fine_3d_morphological_refinement,Low-res 3D coarse mask + full-res refinement,4.3350621104,8.48,12.8150621104,6.07,2107652.101973684,37.83555157782492,3199890,57.442878274356616
+background_corrected_marker_watershed,Background-corrected marker watershed + full-res refinement,3.39,9.04,12.43,6.13,752714.0855263158,13.512359359316045,1740711,31.248402315027572

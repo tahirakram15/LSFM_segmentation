@@ -1,0 +1,58 @@
+{
+  "method": "coarse_to_fine",
+  "input_path": "C:\\Users\\sakra\\Documents\\Codex\\2026-06-28\\you\\outputs\\mouse-brain-lsfm-project\\data\\250616_WT564_NS5-594_Gal3-647_11-49-06.npy",
+  "output_path": "C:\\Users\\sakra\\Documents\\Codex\\2026-06-28\\you\\outputs\\mouse-brain-lsfm-project\\output\\mouse_brain_mask_coarse_to_fine.npy",
+  "cache_path": "C:\\Users\\sakra\\Documents\\Codex\\2026-06-28\\you\\outputs\\mouse-brain-lsfm-project\\output\\coarse_to_fine_cache.npz",
+  "lowres_info": {
+    "z_factor": 2,
+    "xy_factor": 8,
+    "lowres_shape": [
+      304,
+      320,
+      272
+    ],
+    "lowres_runtime_minutes": 0.38015631834665936
+  },
+  "coarse_info": {
+    "p_low": 0.0,
+    "p_high": 0.9491831064224243,
+    "threshold_norm": 0.2568359375,
+    "coarse_ratio": 0.36573456093991874,
+    "inner_ratio": 0.3534246958446207,
+    "outer_ratio": 0.39054707152186535
+  },
+  "fullres_info": {
+    "stage": "fullres_refinement",
+    "shape": [
+      608,
+      2560,
+      2176
+    ],
+    "runtime_minutes": 5.417352398236592,
+    "peak_ram_gb": 10.231475830078125,
+    "threshold_original": 0.24378433299716562,
+    "boundary_threshold": 0.18283824974787422,
+    "boundary_factor": 0.75
+  },
+  "total_runtime_minutes": 6.035281582673391,
+  "mask_summary": {
+    "shape": [
+      608,
+      2560,
+      2176
+    ],
+    "dtype": "uint8",
+    "total_foreground_voxels": 1281452478,
+    "mean_foreground_per_slice": 2107652.101973684,
+    "min_foreground_per_slice": 0,
+    "max_foreground_per_slice": 3199890,
+    "mean_foreground_fraction_per_slice": 0.3783555157782492,
+    "selected_slice_counts": {
+      "0": 216227,
+      "152": 2377339,
+      "304": 3030341,
+      "456": 2260236,
+      "607": 0
+    }
+  }
+}

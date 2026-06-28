@@ -1,0 +1,7 @@
+{
+  "method": "global",
+  "tile_rows": 128,
+  "flush_every": 5,
+  "start_z": 0,
+  "notes": "Fast baseline based on global Otsu thresholding. Useful for quick threshold-only segmentation and sanity checks."
+}

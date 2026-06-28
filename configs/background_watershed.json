@@ -1,0 +1,12 @@
+{
+  "method": "watershed",
+  "z_factor": 2,
+  "xy_factor": 8,
+  "boundary_factor": 0.75,
+  "fg_percentile": 88,
+  "bg_percentile": 35,
+  "flush_every": 5,
+  "start_z": 0,
+  "fill_holes": true,
+  "notes": "Advanced background-corrected watershed method: low-res background correction + watershed + full-res refinement."
+}
